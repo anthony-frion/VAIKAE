@@ -2,5 +2,5 @@ Official implementation of the paper [Variational Augmented Invertible Koopman A
 
 This code implements VAIKAE, a new Koopman autoencoder architecture that enables for stochastic predictions, with tractable likelihood computations.
 
-.. image:: https://github.com/anthony-frion/VAIKAE/blob/main/figures/example_preds_multidatasets.pdf
+.. image:: https://raw.githubusercontent.com/anthony-frion/VAIKAE/blob/main/figures/example_preds_multidatasets.png
 
